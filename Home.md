@@ -1,5 +1,4 @@
-<div align="center">
-<img src="https://github.com/a740g/InForm/blob/master/InForm/resources/Application-icon-128.png">
+![Application-icon-128.png](images/Application-icon-128.png)
 
 # Welcome to **InForm**'s wiki
 
@@ -13,17 +12,13 @@ This wiki is a work in progress.
 
 InForm Designer's interface consists of a toolbox with all the controls you can add to your form, list properties that are dynamically updated according to the currently selected control and a color mixer, which you use to send color data to the preview. The preview is loaded side-by-side with the editor and allows you to see in real time how your form is going to look after compiled.
 
-<div align="center">
-<img src="https://github.com/DualBrain/QB64/blob/main/images/inform_designer.png">
-</div>
+![inform_designer.png](images/inform_designer.png)
 
 # Controls
 
 The following controls are available as of Beta 8. Click their names below to read more about each one:
 
-<div align="center">
-<img src="https://github.com/DualBrain/QB64/blob/main/images/inform_controls.png">
-</div>
+![inform_controls](images/inform_controls.png)
 
 * [[Button]]
 * [[Label]]
