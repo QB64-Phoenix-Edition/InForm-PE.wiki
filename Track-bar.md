@@ -1,8 +1,6 @@
 A TrackBar control presents the user with a draggable slider used to set a value between the preset [[Min]] and [[Max]] values. Returns the Value property.
 
-<div align="center">
-<img src="https://inform.qb64.org/images/trackbar.png">
-</div>
+![trackbar](images/trackbar.png)
 
 By setting the Interval property, you determine the number of ticks that will be displayed along the track. If you want an intermediate set of ticks, use the MinInterval property.
 

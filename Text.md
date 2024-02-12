@@ -1,6 +1,8 @@
 Texts are accessible via an array of variable width STRINGs, using the control's ID:
 
-    Text(ControlID) = "Your text"
+```vb
+Text(ControlID) = "Your text"
+```
 
 ## Controls that use the text property directly
 

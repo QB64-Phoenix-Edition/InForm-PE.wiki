@@ -2,28 +2,34 @@ Controls are manipulated with the following properties. Notice that not all of t
 
 In the beginning of the .bas program that InForm generates, you will see the following section:
 
-    ': This program uses
-    ': InForm - GUI library for QB64 - Beta version 8
-    ': Fellippe Heitor, 2016-2018 - fellippe@qb64.org - @fellippeheitor
-    ': https://github.com/FellippeHeitor/InForm
-    '-----------------------------------------------------------
-    
-    ': Controls' IDs: ------------------------------------------------------------------
-    DIM SHARED Form1 AS LONG
-    DIM SHARED PictureBox1 AS LONG
+```vb
+': This program uses
+': InForm - GUI library for QB64 - Beta version 8
+': Fellippe Heitor, 2016-2018 - fellippe@qb64.org - @fellippeheitor
+': https://github.com/FellippeHeitor/InForm
+'-----------------------------------------------------------
+
+': Controls' IDs: ------------------------------------------------------------------
+DIM SHARED Form1 AS LONG
+DIM SHARED PictureBox1 AS LONG
+```
 
 The shared variables above contain your controls' IDs, and you use them with the Control() array.
 
 Syntax:
 
-    Control(ControlID).Property = Value
+```vb
+Control(ControlID).Property = Value
+```
 
 Caption, Text, Mask and ToolTip properties are separate arrays, and must be used as follows:
 
-    Caption(ControlID) = "Desired Caption"
-    Text(ControlID) = "Desired Text"
-    Mask(ControlID) = "000-0000"
-    ToolTip(ControlID) = "Desired Tool tip"
+```vb
+Caption(ControlID) = "Desired Caption"
+Text(ControlID) = "Desired Text"
+Mask(ControlID) = "000-0000"
+ToolTip(ControlID) = "Desired Tool tip"
+```
 
 To add a hot-key indicator to captions, use the [[SetCaption]] method.
 

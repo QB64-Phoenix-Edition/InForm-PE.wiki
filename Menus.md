@@ -1,8 +1,6 @@
 MenuBar and MenuItem controls provide an easy way to add a menu system to your program.
 
-<div align="center">
-<img src="https://inform.qb64.org/images/menubar.png">
-</div>
+![menubar](images/menubar.png)
 
 To add a new MenuBar item, either go to Insert menu and choose "Menu Bar" or right-click your form and choose "Add menu bar control". After the menu bar has been created, you can continue adding new items directly on the preview, by clicking the empty space next to the last menu bar item.
 
@@ -19,16 +17,16 @@ Menus fonts and colors are based on the main form, so they will change according
 * Menu items can be grouped and have bullets (like RadioButton controls). Set the MarkerStyle to Bullet (from CheckMark) and set the value to true.
 ** If a menu item contains an image icon, it'll not be shown when the item is "checked", so these are mutually exclusive properties.
 
-<div align="center">
-<img src="https://inform.qb64.org/images/menuitems.png">
-</div>
+![menuitems](images/menuitems.png)
 
 * The last menu item can be aligned to the right on the menu bar. Just select it and choose "Right" in the "Text align" drop-down list.
 * After you've added a menu item or menu bar item you can reorder them by changing their z-order (Edit->Z-ordering).
 
 To change the value of a MenuItem control that has been created with the bullets style to True at runtime, use the **SetRadioButtonValue** method, as that'll make sure to properly set the other MenuItem controls in the same group to False first:
 
-    SetRadioButtonValue ControlID
+```vb
+SetRadioButtonValue ControlID
+```
 
 ### [[Events]]
 

@@ -4,28 +4,38 @@
 
 Adds a new item to the end of the list.
 
-    AddItem ControlID, "Item"
+```vb
+AddItem ControlID, "Item"
+```
 
 ## SUB RemoveItem
 
 Removes the item specified.
 
-    RemoveItem ControlID, ItemIndexToRemove%
+```vb
+RemoveItem ControlID, ItemIndexToRemove%
+```
 
 ## SUB ResetList
 
 Erases all list items.
 
-    ResetList ControlID
+```vb
+ResetList ControlID
+```
 
 ## SUB ReplaceItem
 
 Replaces the text of the specified item with the new one provided.
 
-    ReplaceItem ControlID, ItemIndexToReplace%, "New item"
+```vb
+ReplaceItem ControlID, ItemIndexToReplace%, "New item"
+```
 
 ## FUNCTION GetItem
 
 Returns an item's contents.
 
-    DesiredItem$ = GetItem$(ControlID, ItemIndexToRead%)
+```vb
+DesiredItem$ = GetItem$(ControlID, ItemIndexToRead%)
+```

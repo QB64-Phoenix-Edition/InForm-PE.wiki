@@ -2,7 +2,9 @@ The LoadImage method is used to load a valid image file into a control's helper 
 
 Usage:
 
-    LoadImage Control(ControlID), ImageFile$
+```vb
+LoadImage Control(ControlID), ImageFile$
+```
 
 If the ImageFile$ specified can't be found or isn't a valid image, one of the following will happen:
 
@@ -11,4 +13,6 @@ If the ImageFile$ specified can't be found or isn't a valid image, one of the fo
 
 To reset a control's canvas, pass an empty ImageFile$ to the LoadImage method:
 
-    LoadImage Control(ControlID), ""
+```vb
+LoadImage Control(ControlID), ""
+```

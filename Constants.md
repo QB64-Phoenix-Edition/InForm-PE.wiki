@@ -31,7 +31,7 @@ The traditional way of having boolean variables in QB64 is by setting True = -1,
 * MsgBox_YesNoCancel
 * MsgBox_YesNo
 * MsgBox_RetryCancel
-* MsgBox_CancelTryagainContinue
+* MsgBox_CancelTryAgainContinue
 
 ### Icons
 
@@ -45,7 +45,7 @@ The traditional way of having boolean variables in QB64 is by setting True = -1,
 * MsgBox_DefaultButton1
 * MsgBox_DefaultButton2
 * MsgBox_DefaultButton3
-* MsgBox_Defaultbutton4
+* MsgBox_DefaultButton4
 
 ### Modal
 
@@ -62,7 +62,7 @@ The traditional way of having boolean variables in QB64 is by setting True = -1,
 * MsgBox_Ignore
 * MsgBox_Yes
 * MsgBox_No
-* MsgBox_Tryagain
+* MsgBox_TryAgain
 * MsgBox_Continue
 
 See also:

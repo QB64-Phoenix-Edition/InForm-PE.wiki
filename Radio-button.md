@@ -1,12 +1,10 @@
 Radio buttons allow users to choose an option in a group.
 
-<div align="center">
-<img src="https://inform.qb64.org/images/radio.png">
-</div>
+![radio](images/radio.png)
 
 The user is presented with a circle that is either empty or checked followed by a label indicating the setting that is being edited.
 
-Radio buttons are groupable. If they are on the main form, they are naturally exclusive, meaning that you can't have more than one selected simultaneously. However, if you add them to a frame, they can be selected independently from radio button controls outside the frame.
+Radio buttons can be grouped. If they are on the main form, they are naturally exclusive, meaning that you can't have more than one selected simultaneously. However, if you add them to a frame, they can be selected independently from radio button controls outside the frame.
 
 At design time, you can set the [[Value]] property to [[True|Constants#boolean]] or [[False|Constants#boolean]] to have it saved with a bullet preset. At runtime, user manipulation triggers the ValueChanged event, and you can read the .Value property which will return either True or False.
 

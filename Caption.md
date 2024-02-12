@@ -2,7 +2,9 @@ Captions hold the text that is shown to the user on a control. For [[Textbox]] c
 
 Captions are accessible via an array of variable width STRINGs, using the control's ID:
 
-    Caption(ControlID) = "Caption contents"
+```vb
+Caption(ControlID) = "Caption contents"
+```
 
 To add a hot-key indicator to a caption, use the [[SetCaption]] method.
 

@@ -4,4 +4,4 @@ In the [[BeforeInit]] event, set this variable to True to avoid showing the form
 
 **Caution**
 
-* If you *do* set __UI_KeepScreenHidden to True, don't forget to use _SCREENSHOW somewhere later in your program, or your main form will never be displayed and your program will keep running as a hidden window.
+* If you *do* set __UI_KeepScreenHidden to True, don't forget to use `_SCREENSHOW` somewhere later in your program, or your main form will never be displayed and your program will keep running as a hidden window.

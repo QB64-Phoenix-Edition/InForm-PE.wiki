@@ -1,8 +1,6 @@
 Buttons can be clicked to trigger actions.
 
-<div align="center">
-<img src="https://inform.qb64.org/images/buttons.png">
-</div>
+![buttons](images/buttons.png)
 
 ### [[Events]]
 
