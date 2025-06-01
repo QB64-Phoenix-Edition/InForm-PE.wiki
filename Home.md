@@ -12,6 +12,12 @@ InForm Designer's interface consists of a toolbox with all the controls you can 
 
 ![inform_designer](images/inform_designer.png)
 
+## Tutorial
+
+MPGCAN created a tutorial for InForm that is now hosted on GitHub. You can access it at the following link:
+
+[InForm Tutorial by MPGCAN](https://raw.githack.com/a740g/InForm-PE/refs/heads/master/docs/tutorial/index.html)
+
 ## Controls
 
 The following controls are available as of Beta 8. Click their names below to read more about each one:
