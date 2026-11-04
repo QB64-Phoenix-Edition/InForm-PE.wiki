@@ -6,6 +6,8 @@ Methods are SUBs or FUNCTIONs that change how controls behave or complement thei
 * SUB [[SetRadioButtonValue]] - For radio button and menu item groups with bullet style
 * SUB [[SetFocus]]
 * SUB [[SetFrameRate]] - Adjust BeforeUpdateDisplay refresh rate
+* SUB [[__UI_DoEvents]] - Keep form responsive during long operations
+* SUB [[__UI_Delay]] - Delay while keeping form redrawn
 
 **ListBox and Dropdown List specific**
 

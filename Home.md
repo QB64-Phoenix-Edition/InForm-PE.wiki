@@ -109,6 +109,8 @@ Methods are SUBs or FUNCTIONs that change control behavior:
 * [[MessageBox Function]] - Display message boxes
 * [[PictureBox Drawing]] - Drawing on PictureBox controls
 * [[SetFrameRate]] - Adjust BeforeUpdateDisplay refresh rate
+* [[__UI_DoEvents]] - Keep form responsive during long operations
+* [[__UI_Delay]] - Delay while keeping form redrawn
 
 ### Helper Functions
 
@@ -126,6 +128,7 @@ Methods are SUBs or FUNCTIONs that change control behavior:
 * [[__UI_KeyHit]] - Keyboard input handling
 * [[__UI_UnloadSignal]] - Program close signal
 * [[__UI_KeepScreenHidden]] - Keep screen hidden
+* [[__UI_ContextMenuSourceID]] - ID of control that triggered a context menu
 
 ## Tips and Tricks
 

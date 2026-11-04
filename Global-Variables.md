@@ -6,5 +6,3 @@
 * [[__UI_UnloadSignal]]
 * [[__UI_KeepScreenHidden]]
 * [[__UI_ContextMenuSourceID]] - ID of control that triggered a context menu
-* [[__UI_DoEvents]] - Keep form responsive during long operations
-* [[__UI_Delay]] - Delay while keeping form redrawn
