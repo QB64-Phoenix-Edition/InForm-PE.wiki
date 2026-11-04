@@ -14,7 +14,7 @@ SetCaption Button1, "&OK"
 
 The ampersand symbol (&) is used to indicate that the following letter will be used as a hot-key, meaning that the user will be able to hold Alt and press the letter to activate this control.
 
-You can use `\n` to add a line break in a caption and it will be replaced with a CHR$(10). Line breaks work with [[Label]] and [[Progress bar]] controls that have the [[WordWrap]] property set to [[True|Constants]].
+You can use `\n` to add a line break in a caption and it will be replaced with a CHR$(10). Line breaks work with [[Label]] and [[Progress bar]] controls that have the [[Word Wrap]] property set to [[True|Constants]].
 
 ## Notes
 

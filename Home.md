@@ -72,8 +72,8 @@ Controls are manipulated with properties. Key property documentation:
 * [[Stretch]] - Image stretching behavior
 * [[Tool tip]] - Tooltip text
 * [[PasswordField]] - Password masking for text boxes
-* [[WordWrap]] - Text wrapping for labels
-* [[ShowPercentage]] - Percentage display for progress bars
+* [[Word Wrap]] - Text wrapping for labels
+* [[Show Percentage]] - Percentage display for progress bars
 * [[HelperCanvas]] - Image pointer for controls (alternative to LoadImage)
 * [[Redraw]] - Force specific control to redraw
 

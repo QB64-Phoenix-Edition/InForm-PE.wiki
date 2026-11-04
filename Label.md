@@ -2,7 +2,7 @@ Labels are used to display information to the user.
 
 ![labels](images/labels.png)
 
-At design time, labels are automatically resized when you change their captions or fonts. If you set the WordWrap property to [[True|Constants]], you can enter multiple lines by adding a line break with the escape code **\n** in the Editor. At runtime you use CHR$(10) as a line break character (or even with **\n** if you use the [[SetCaption]] method).
+At design time, labels are automatically resized when you change their captions or fonts. If you set the Word Wrap property to [[True|Constants]], you can enter multiple lines by adding a line break with the escape code **\n** in the Editor. At runtime you use CHR$(10) as a line break character (or even with **\n** if you use the [[SetCaption]] method).
 
 ### [[Events]]
 
@@ -22,7 +22,7 @@ At design time, labels are automatically resized when you change their captions 
 * [[Caption]]
 * [[Top/Left/Width/Height|Position and size]]
 * [[Font]]
-* [[WordWrap]]
+* [[Word Wrap]]
 * [[Tool tip]]
 * [[ForeColor|Color-properties]]
 * [[Disabled]]
