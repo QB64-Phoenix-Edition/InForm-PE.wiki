@@ -76,6 +76,7 @@ Controls are manipulated with properties. Key property documentation:
 * [[Show Percentage]] - Percentage display for progress bars
 * [[HelperCanvas]] - Image pointer for controls (alternative to LoadImage)
 * [[Redraw]] - Force specific control to redraw
+* [[AutoSize]] - Auto-resize labels to fit text
 
 ## Events
 
@@ -102,10 +103,17 @@ Methods are SUBs or FUNCTIONs that change control behavior:
 * [[SetCaption]] - Change control captions with hot-key support
 * [[SetFocus]] - Set keyboard focus to a control
 * [[SetRadioButtonValue]] - Handle radio button groups
-* [[List methods]] - AddItem, RemoveItem, ResetList, ReplaceItem, GetItem
+* [[List methods]] - AddItem, RemoveItem, ResetList, ReplaceItem, GetItem, MoveItem, SelectItem
 * [[MessageBox Function]] - Display message boxes
 * [[PictureBox Drawing]] - Drawing on PictureBox controls
 * [[SetFrameRate]] - Adjust BeforeUpdateDisplay refresh rate
+
+### Helper Functions
+
+* [[Replace]] - String replacement with case sensitivity option
+* [[Darken]] - Reduce color brightness by percentage
+* [[IsNumber]] - Validate if a string is a valid number
+* [[RawText]] - Get raw user input from masked textboxes
 
 ## Global Variables and Constants
 

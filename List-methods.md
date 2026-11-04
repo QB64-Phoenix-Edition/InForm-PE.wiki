@@ -32,10 +32,26 @@ Replaces the text of the specified item with the new one provided.
 ReplaceItem ControlID, ItemIndexToReplace%, "New item"
 ```
 
+## SUB MoveItem
+
+Moves an item to a new position in the list. The items in between shift over. The selected item stays selected.
+
+```vb
+MoveItem ControlID, ItemToMove%, NewPosition%
+```
+
 ## FUNCTION GetItem
 
 Returns an item's contents.
 
 ```vb
 DesiredItem$ = GetItem$(ControlID, ItemIndexToRead%)
+```
+
+## FUNCTION SelectItem
+
+Locates the first item in the list that matches the given text, sets the .Value property to select it, and returns True if found.
+
+```vb
+found%% = SelectItem%%(ControlID, "Item text")
 ```
