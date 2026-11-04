@@ -66,6 +66,7 @@ Controls are manipulated with properties. Key property documentation:
 * [[Disabled]] - Disabling controls
 * [[Hidden]] - Hiding controls
 * [[Align]] - Text alignment options
+* [[VAlign]] - Vertical alignment options
 * [[BackStyle]] - Opaque vs transparent backgrounds
 * [[HasBorder]] - Border visibility
 * [[Stretch]] - Image stretching behavior
