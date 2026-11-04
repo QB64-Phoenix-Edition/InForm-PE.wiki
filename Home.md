@@ -38,3 +38,26 @@ The following controls are available as of Beta 8. Click their names below to re
 * [[Frame]]
 * [[Toggle switch]]
 * [[Menus]]
+* [[ContextMenu]]
+* [[TabControl]]
+
+## Advanced Features
+
+InForm-PE includes several advanced features for building sophisticated applications:
+
+* [[Themes]] - Built-in and custom themes for styling your application (xp, light, dark, and custom themes)
+* [[Anchors]] - Controls that automatically move and stretch when forms are resized
+* [[PropertyGrid]] - Turn frames into editable property lists with automatic layout and scrolling
+* [[TabControl]] - Multi-page forms with tabbed interfaces
+
+## Extension Libraries
+
+InForm-PE includes a collection of extension libraries for additional functionality. These are documented in the main repository's [docs/](https://github.com/QB64-Phoenix-Edition/InForm-PE/tree/master/docs) directory:
+
+* Data structures (Array, HMap, HSet, LList, Queue, Stack)
+* String utilities (String, StringFile)
+* File formats (INI manager, GIFPlay for animated GIFs)
+* System utilities (Memory, Pathname, Resource, Time, Timer)
+* And more
+
+See the [InForm-PE repository](https://github.com/QB64-Phoenix-Edition/InForm-PE) for complete documentation on all extension libraries.
