@@ -123,7 +123,6 @@ Methods are SUBs or FUNCTIONs that change control behavior:
 
 * [[Global Variables]] - Global variables affecting drawing and input
 * [[Constants]] - Boolean constants, alignment constants, message box constants
-* [[__UI_-prefix]] - Internal variable naming convention
 * [[__UI_ForceRedraw]] - Force immediate redraw
 * [[__UI_KeyHit]] - Keyboard input handling
 * [[__UI_UnloadSignal]] - Program close signal
