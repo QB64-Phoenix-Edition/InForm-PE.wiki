@@ -28,7 +28,9 @@ To read the text of the selected item, use the [[GetItem|List methods]] method.
 * [[RemoveItem|List methods]]
 * [[ResetList|List methods]]
 * [[ReplaceItem|List methods]]
+* [[MoveItem|List methods]]
 * [[GetItem|List methods]]
+* [[SelectItem|List methods]]
 
 ### [[Properties]] editable at runtime
 

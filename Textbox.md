@@ -23,7 +23,7 @@ The Caption property can be used to display a caption inside the textbox. The ca
 
 ### [[Methods]]
 
-* [[RawText$|Mask]]
+* [[RawText]]
 
 ### [[Properties]] editable at runtime
 

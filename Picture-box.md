@@ -52,10 +52,14 @@ EndDraw PictureBox1
 ### [[Methods]]
 
 * [[LoadImage]]
-* [[BeginDraw/EndDraw|PictureBox Drawing]]
+* [[BeginDraw|PictureBox Drawing]]
+* [[EndDraw|PictureBox Drawing]]
 
 ### [[Properties]] editable at runtime
 
 * [[Top/Left/Width/Height|Position and size]]
+* [[Stretch]]
 * [[Tool tip]]
+* [[Color properties]]
 * [[Hidden]]
+* [[HelperCanvas]]

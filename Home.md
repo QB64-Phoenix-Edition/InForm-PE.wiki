@@ -69,6 +69,8 @@ Controls are manipulated with properties. Key property documentation:
 * [[VAlign]] - Vertical alignment options
 * [[BackStyle]] - Opaque vs transparent backgrounds
 * [[HasBorder]] - Border visibility
+* [[BorderSize]] - Border thickness (1-10 pixels)
+* [[Padding]] - Internal spacing around content
 * [[Stretch]] - Image stretching behavior
 * [[Tool tip]] - Tooltip text
 * [[PasswordField]] - Password masking for text boxes

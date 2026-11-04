@@ -13,4 +13,6 @@ If you set its Show Percentage property to True, you can have the control's Capt
 * [[Disabled]]
 * [[Hidden]]
 * [[Value]]
-* [[Min and Max]]
+* [[Min|Min and Max]]
+* [[Max|Min and Max]]
+* [[Show Percentage]]

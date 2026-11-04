@@ -23,6 +23,7 @@ At design time, labels are automatically resized when you change their captions 
 * [[Top/Left/Width/Height|Position and size]]
 * [[Font]]
 * [[Word Wrap]]
+* [[AutoSize]]
 * [[Tool tip]]
 * [[ForeColor|Color-properties]]
 * [[Disabled]]

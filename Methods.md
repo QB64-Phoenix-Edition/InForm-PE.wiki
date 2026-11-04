@@ -5,6 +5,7 @@ Methods are SUBs or FUNCTIONs that change how controls behave or complement thei
 * SUB [[SetCaption]]
 * SUB [[SetRadioButtonValue]] - For radio button and menu item groups with bullet style
 * SUB [[SetFocus]]
+* SUB [[SetFrameRate]] - Adjust BeforeUpdateDisplay refresh rate
 
 **ListBox and Dropdown List specific**
 
@@ -12,8 +13,19 @@ Methods are SUBs or FUNCTIONs that change how controls behave or complement thei
 * SUB [[RemoveItem|List methods]]
 * SUB [[ResetList|List methods]]
 * SUB [[ReplaceItem|List methods]]
+* SUB [[MoveItem|List methods]]
 * FUNCTION [[GetItem|List methods]]
+* FUNCTION [[SelectItem|List methods]]
+
+**PictureBox drawing**
+
+* SUB [[BeginDraw|PictureBox Drawing]]
+* SUB [[EndDraw|PictureBox Drawing]]
 
 ### Helper functions
 
 * [[MessageBox-Function]]
+* [[Replace]] - String replacement
+* [[Darken]] - Color darkening
+* [[IsNumber]] - Number validation
+* [[RawText]] - Get raw input from masked textboxes

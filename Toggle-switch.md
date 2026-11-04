@@ -25,3 +25,4 @@ state%% = Control(myToggleControlID).Value
 * [[Color properties]]
 * [[Disabled]]
 * [[Hidden]]
+* [[Value]]

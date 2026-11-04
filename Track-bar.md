@@ -26,4 +26,5 @@ By setting the [[Interval]] property, you determine the number of ticks that wil
 * [[Value]]
 * [[Min|Min and Max]]
 * [[Max|Min and Max]]
-* [[Interval]] (no dedicated page - see Min and Max for related properties)
+* [[Interval]]
+* [[Min Interval]]

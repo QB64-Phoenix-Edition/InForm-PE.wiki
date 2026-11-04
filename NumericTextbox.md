@@ -38,5 +38,5 @@ The Caption property can be used to display a caption inside the input box. The 
 * [[Disabled]]
 * [[BackStyle]]
 * [[Hidden]]
-* [[Min]]
-* [[Max]]
+* [[Min|Min and Max]]
+* [[Max|Min and Max]]
