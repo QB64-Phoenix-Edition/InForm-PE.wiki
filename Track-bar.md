@@ -24,6 +24,6 @@ By setting the Interval property, you determine the number of ticks that will be
 * [[BackStyle]]
 * [[Hidden]]
 * [[Value]]
-* [[Min|Min-and-Max]]
-* [[Max|Min-and-Max]]
-* [[Interval]] (no dedicated page - see Min-and-Max for related properties)
+* [[Min|Min and Max]]
+* [[Max|Min and Max]]
+* [[Interval]] (no dedicated page - see Min and Max for related properties)

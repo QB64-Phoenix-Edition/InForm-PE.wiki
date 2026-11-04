@@ -16,4 +16,4 @@ Code showcasing the technique:
 
 #### See also
 
-[[Picture-box]]
+[[Picture box]]

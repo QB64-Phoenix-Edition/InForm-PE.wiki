@@ -52,7 +52,7 @@ Changes to properties are usually applied immediately, but you will eventually n
 * [[VAlign|Align]]
 * [[BorderColor|Color properties]]
 * [[Value]]
-* [[Min-and-Max]]
+* [[Min and Max]]
 * [[Interval]]
 * [[ShowPercentage]]
 * [[WordWrap]]
