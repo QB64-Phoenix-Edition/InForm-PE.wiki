@@ -1,4 +1,4 @@
-A ProgressBar control presents the user with a visual indication of the progress of an on-going task. Set its [[Min]] and [[Max]] properties and then update its [[Value]] property at runtime.
+A ProgressBar control presents the user with a visual indication of the progress of an ongoing task. Set its [[Min]] and [[Max]] properties and then update its [[Value]] property at runtime.
 
 ![progressbar](images/progressbar.png)
 

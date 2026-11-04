@@ -4,11 +4,11 @@ Displays a message to the user and returns a value indicating the button that wa
 FUNCTION MessageBox& (Message$, Title$, Setup AS LONG)
 ```
 
-Not specifying Title$ will have the message box inherit the main form's title/caption.
+If you don't specify Title$, the message box will inherit the main form's title/caption.
 
-Setup is a combination (button + icon) of:
+Setup is a combination of button and icon options:
 
-* Buttons, which can be `MsgBox_OkOnly`, `MsgBox_OkCancel`, `MsgBox_AbortRetryIgnore`, `MsgBox_YesNoCancel`, `MsgBox_YesNo`, `MsgBox_RetryCancel`, `MsgBox_CancelTryAgainContinue`, `MsgBox_CancelTryAgainContinue`.
+* Buttons, which can be `MsgBox_OkOnly`, `MsgBox_OkCancel`, `MsgBox_AbortRetryIgnore`, `MsgBox_YesNoCancel`, `MsgBox_YesNo`, `MsgBox_RetryCancel`, `MsgBox_CancelTryAgainContinue`.
 * Icons, which can be `MsgBox_Critical`, `MsgBox_Question`, `MsgBox_Exclamation`, `MsgBox_Information`
 
 The possible return values are: `MsgBox_Ok`, `MsgBox_Cancel`, `MsgBox_Abort`, `MsgBox_Retry`, `MsgBox_Ignore`, `MsgBox_Yes`, `MsgBox_No`, `MsgBox_TryAgain`, `MsgBox_Continue`.

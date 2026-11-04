@@ -6,7 +6,7 @@ You add items using the AddItem method. At design time you do so by changing the
 
 At design time, you can set the [[Value]] property to have an item saved preselected.
 
-At run time, you can read which item is currently selected by reading the [[Value]] property:
+At runtime, you can read which item is currently selected by reading the [[Value]] property:
 
 ```vb
 theItem% = Control(ControlID).Value

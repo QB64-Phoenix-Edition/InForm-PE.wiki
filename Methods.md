@@ -6,7 +6,7 @@ Methods are SUBs or FUNCTIONs that change how controls behave or complement thei
 * SUB [[SetRadioButtonValue]] - For radio button and menu item groups with bullet style
 * SUB [[SetFocus]]
 
-**Listbox and Dropdown List specific**
+**ListBox and Dropdown List specific**
 
 * SUB [[AddItem|List methods]]
 * SUB [[RemoveItem|List methods]]

@@ -1,4 +1,4 @@
-Events are SUBs that are triggered after the controls in your form are manipulated at runtime. This is a central part to InForm's functionality, as this is where you write the code to respond to the controls.
+Events are SUBs that are triggered after the controls in your form are manipulated at runtime. This is a central part of InForm's functionality, as this is where you write the code to respond to the controls.
 
 #### Control-specific events
 

@@ -14,17 +14,17 @@ Menus fonts and colors are based on the main form, so they will change according
 
 * Add hot-key shortcuts using the [[SetCaption]] (or at design time in the Editor) by adding an ampersand before the desired letter ("&File", "E&xit").
 * Add a separator by finishing the item before the desired separator position with a hyphen ("Save &as...-")
-* Menu items can have an icon (must be a regular image, not an .ico file though). Just select the "Image file" property in the editor and enter an image file name. It'll be instantly loaded and shown. (in code you must use the [[LoadImage]] method).
+* Menu items can have an icon (must be a regular image, not an .ico file though). Just select the "Image file" property in the editor and enter an image file name. It will be instantly loaded and shown. (In code you must use the [[LoadImage]] method).
 * Menu items can be checked. Just set the Value property to True.
 * Menu items can be grouped and have bullets (like RadioButton controls). Set the MarkerStyle to Bullet (from CheckMark) and set the value to true.
-** If a menu item contains an image icon, it'll not be shown when the item is "checked", so these are mutually exclusive properties.
+** If a menu item contains an image icon, it will not be shown when the item is "checked", so these are mutually exclusive properties.
 
 ![menuitems](images/menuitems.png)
 
 * The last menu item can be aligned to the right on the menu bar. Just select it and choose "Right" in the "Text align" drop-down list.
 * After you've added a menu item or menu bar item you can reorder them by changing their z-order (Edit->Z-ordering).
 
-To change the value of a MenuItem control that has been created with the bullets style to True at runtime, use the **SetRadioButtonValue** method, as that'll make sure to properly set the other MenuItem controls in the same group to False first:
+To change the value of a MenuItem control that has been created with the bullets style to True at runtime, use the **SetRadioButtonValue** method, as that will make sure to properly set the other MenuItem controls in the same group to False first:
 
 ```vb
 SetRadioButtonValue ControlID

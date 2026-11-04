@@ -1,4 +1,4 @@
-The Font property holds the handle of the loaded font associated with a control. It must be set using the [[SetFont|Font#setfont-method]] method and must not be directly manipulated with QB64's builtin font commands.
+The Font property holds the handle of the loaded font associated with a control. It must be set using the [[SetFont|Font#setfont-method]] method and must not be directly manipulated with QB64's built-in font commands.
 
 ## SetFont method
 
@@ -12,7 +12,7 @@ Control(ControlID).Font = SetFont(FontName$, FontSize%)
   * In Windows, if a path isn't specified the default font location **C:\Windows\Font** is searched.
 * FontSize% is in pixels, not points.
 
-You can also use QB64's builtin fonts (_FONT 16 or_FONT 8). To do so, specify only the FontSize% parameter:
+You can also use QB64's built-in fonts (_FONT 16 or _FONT 8). To do so, specify only the FontSize% parameter:
 
 Examples:
 
@@ -31,7 +31,7 @@ Use a question mark (?) to specify multiple fonts. This is useful when you wish 
 Control(ControlID).Font = SetFont("font1.ttf?relative/path/font2.ttf?c:\absolutepath\font3.ttf", FontSize%)
 ```
 
-The default font for new controls is **segoeui.ttf** in Windows, which then falls back to **arial.ttf** if the former can't be loaded. The next font attempted is also Arial, but InForm attempts to load it from the default fonts folder on macOS. If all fails that probably means we're in Linux and then either Arial or Liberation fonts are loaded. If all fails, the font that's shipped with InForm is then loaded from **InForm/resources/NotoMono-Regular.ttf**. All of them are attempted at size 12.
+The default font for new controls is **segoeui.ttf** in Windows, which then falls back to **arial.ttf** if the former can't be loaded. The next font attempted is also Arial, but InForm attempts to load it from the default fonts folder on macOS. If all fail, that probably means we're in Linux and then either Arial or Liberation fonts are loaded. If all fail, the font that's shipped with InForm is then loaded from **InForm/resources/NotoMono-Regular.ttf**. All of them are attempted at size 12.
 
 If you don't set a control's font property, it will inherit its container's font (either the main form or a frame, if any).
 

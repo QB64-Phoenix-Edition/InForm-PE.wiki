@@ -1,6 +1,6 @@
 Controls are manipulated with the following properties. Notice that not all of them apply to every control. You access a control's property by manipulating the Control() array. ControlID refers to a unique ID that's assigned to each control at load time.
 
-In the beginning of the .bas program that InForm generates, you will see the following section:
+At the beginning of the .bas program that InForm generates, you will see the following section:
 
 ```vb
 ': This program uses
