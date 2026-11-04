@@ -20,7 +20,7 @@ MPGCAN created a tutorial for InForm that is now hosted on GitHub. You can acces
 
 ## Controls
 
-The following controls are available as of Beta 8. Click their names below to read more about each one:
+The following controls are available. Click their names below to read more about each one:
 
 ![inform_controls](images/inform_controls.png)
 
@@ -32,7 +32,7 @@ The following controls are available as of Beta 8. Click their names below to re
 * [[Radio button]]
 * [[List]]
 * [[Dropdown list|List]]
-* [[Track bar/Slider|Track Bar]]
+* [[Track bar]]
 * [[Progress bar]]
 * [[Picture box]]
 * [[Frame]]
@@ -49,6 +49,69 @@ InForm-PE includes several advanced features for building sophisticated applicat
 * [[Anchors]] - Controls that automatically move and stretch when forms are resized
 * [[PropertyGrid]] - Turn frames into editable property lists with automatic layout and scrolling
 * [[TabControl]] - Multi-page forms with tabbed interfaces
+
+## Properties
+
+Controls are manipulated with properties. Key property documentation:
+
+* [[Properties]] - Overview of all available properties
+* [[Position and size]] - Top, Left, Width, Height
+* [[Font]] - Font management and SetFont method
+* [[Color properties]] - BackColor, ForeColor, BorderColor, etc.
+* [[Caption]] - Control captions and labels
+* [[Text]] - Text content for various controls
+* [[Value]] - Control values (for lists, checkboxes, track bars, etc.)
+* [[Min and Max]] - Minimum and maximum values
+* [[Mask]] - Input masks for text boxes
+* [[Disabled]] - Disabling controls
+* [[Hidden]] - Hiding controls
+* [[Align]] - Text alignment options
+* [[BackStyle]] - Opaque vs transparent backgrounds
+* [[HasBorder]] - Border visibility
+* [[Stretch]] - Image stretching behavior
+* [[Tool tip]] - Tooltip text
+* [[PasswordField]] - Password masking for text boxes
+* [[WordWrap]] - Text wrapping for labels
+* [[ShowPercentage]] - Percentage display for progress bars
+
+## Events
+
+Events are SUBs triggered when controls are manipulated:
+
+* [[Events]] - Overview of all available events
+* [[Mouse events]] - Click, MouseDown/Up, MouseEnter/Leave
+* [[Focus events]] - FocusIn/FocusOut
+* [[KeyPress]] - Keyboard input events
+* [[Keyboard modifiers]] - Ctrl, Shift, Alt key states
+* [[TextChanged]] - Text content changes
+* [[ValueChanged]] - Value changes (lists, checkboxes, track bars)
+* [[BeforeInit]] - Before form initialization
+* [[OnLoad]] - After form is first shown
+* [[BeforeUpdateDisplay]] - Before form repaint
+* [[BeforeUnload]] - Before program closes
+
+## Methods
+
+Methods are SUBs or FUNCTIONs that change control behavior:
+
+* [[Methods]] - Overview of all available methods
+* [[LoadImage]] - Load images into controls
+* [[SetCaption]] - Change control captions with hot-key support
+* [[SetFocus]] - Set keyboard focus to a control
+* [[SetRadioButtonValue]] - Handle radio button groups
+* [[List methods]] - AddItem, RemoveItem, ResetList, ReplaceItem, GetItem
+* [[MessageBox Function]] - Display message boxes
+* [[PictureBox Drawing]] - Drawing on PictureBox controls
+
+## Global Variables and Constants
+
+* [[Global Variables]] - Global variables affecting drawing and input
+* [[Constants]] - Boolean constants, alignment constants, message box constants
+* [[__UI_-prefix]] - Internal variable naming convention
+* [[__UI_ForceRedraw]] - Force immediate redraw
+* [[__UI_KeyHit]] - Keyboard input handling
+* [[__UI_UnloadSignal]] - Program close signal
+* [[__UI_KeepScreenHidden]] - Keep screen hidden
 
 ## Extension Libraries
 
