@@ -3,7 +3,7 @@ Methods are SUBs or FUNCTIONs that change how controls behave or complement thei
 * SUB [[LoadImage]]
 * FUNCTION [[SetFont|Font#setfont-method]]
 * SUB [[SetCaption]]
-* SUB [[SetRadioButtonValue]]
+* SUB [[SetRadioButtonValue]] - For radio button and menu item groups with bullet style
 * SUB [[SetFocus]]
 
 **Listbox and Dropdown List specific**
@@ -16,6 +16,4 @@ Methods are SUBs or FUNCTIONs that change how controls behave or complement thei
 
 ### Helper functions
 
-* [[Replace]]
-* [[Darken]]
-* [[MessageBox]]
+* [[MessageBox-Function]]

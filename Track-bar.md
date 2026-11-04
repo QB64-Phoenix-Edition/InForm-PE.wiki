@@ -1,4 +1,4 @@
-A TrackBar control presents the user with a draggable slider used to set a value between the preset [[Min]] and [[Max]] values. Returns the Value property.
+A TrackBar control presents the user with a draggable slider used to set a value between the preset Min and Max values. Returns the Value property.
 
 ![trackbar](images/trackbar.png)
 
@@ -24,7 +24,6 @@ By setting the Interval property, you determine the number of ticks that will be
 * [[BackStyle]]
 * [[Hidden]]
 * [[Value]]
-* [[Min]]
-* [[Max]]
-* [[Interval]]
-* [[MinInterval|Interval]]
+* [[Min|Min-and-Max]]
+* [[Max|Min-and-Max]]
+* [[Interval]] (no dedicated page - see Min-and-Max for related properties)

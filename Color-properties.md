@@ -1,4 +1,4 @@
-The color properties hold _UNSIGNED LONG values representing the_RGB32 color that will be used to print a control's [[caption]] or [[text]]. You can also pass color values using hexadecimal values (using the prefix &H) directly.
+The color properties hold _UNSIGNED LONG values representing the_RGB32 color that will be used to print a control's caption or text. You can also pass color values using hexadecimal values (using the prefix &H) directly.
 
 ![mixer](images/mixer.png)
 

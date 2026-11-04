@@ -18,14 +18,14 @@ By adding code to these two events, you can, for example, emulate a hovering eff
 * [[Label]]
 * [[Textbox]]
 * [[Checkbox]]
-* [[Radio button]]
+* [[Radio-button]]
 * [[List]]
 * [[Dropdown list|List]]
-* [[Track bar/Slider|Track bar]]
-* [[Progress bar]]
-* [[Picture box]]
+* [[Track-bar]]
+* [[Progress-bar]]
+* [[Picture-box]]
 * [[Frame]]
-* [[Toggle Switch]]
+* [[Toggle-switch]]
 
 #### See also
 
