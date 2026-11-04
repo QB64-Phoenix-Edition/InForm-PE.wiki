@@ -74,6 +74,8 @@ Controls are manipulated with properties. Key property documentation:
 * [[PasswordField]] - Password masking for text boxes
 * [[WordWrap]] - Text wrapping for labels
 * [[ShowPercentage]] - Percentage display for progress bars
+* [[HelperCanvas]] - Image pointer for controls (alternative to LoadImage)
+* [[Redraw]] - Force specific control to redraw
 
 ## Events
 
@@ -103,6 +105,7 @@ Methods are SUBs or FUNCTIONs that change control behavior:
 * [[List methods]] - AddItem, RemoveItem, ResetList, ReplaceItem, GetItem
 * [[MessageBox Function]] - Display message boxes
 * [[PictureBox Drawing]] - Drawing on PictureBox controls
+* [[SetFrameRate]] - Adjust BeforeUpdateDisplay refresh rate
 
 ## Global Variables and Constants
 
@@ -113,6 +116,10 @@ Methods are SUBs or FUNCTIONs that change control behavior:
 * [[__UI_KeyHit]] - Keyboard input handling
 * [[__UI_UnloadSignal]] - Program close signal
 * [[__UI_KeepScreenHidden]] - Keep screen hidden
+
+## Tips and Tricks
+
+* [[Tips and Tricks]] - Useful tips for working with InForm-PE (fonts, splash screens, screen resize, button focus, masked text, simulating clicks)
 
 ## Extension Libraries
 

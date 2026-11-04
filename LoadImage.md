@@ -16,3 +16,15 @@ To reset a control's canvas, pass an empty ImageFile$ to the LoadImage method:
 ```vb
 LoadImage Control(ControlID), ""
 ```
+
+## Alternative: HelperCanvas Property
+
+The LoadImage method requires a file path to an image. However, if you have a pointer (reference) to an image, you can use the [[HelperCanvas]] property instead. This is useful when working with embedded images or images loaded into memory.
+
+Example:
+
+```vb
+Control(ControlID).HelperCanvas = image_ptr&
+```
+
+For an embedded image, you can extract this pointer using `_LOADIMAGE` with the `_EMBEDDED$` function. See the tutorial on [Icons and Images](https://raw.githack.com/a740g/InForm-PE/refs/heads/master/docs/tutorial/icons_and_images.html) for more details.
