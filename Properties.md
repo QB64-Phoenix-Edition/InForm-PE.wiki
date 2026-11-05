@@ -66,5 +66,8 @@ Changes to properties are usually applied immediately, but you will eventually n
 * [[Tool tip]]
 * [[PasswordField]]
 * [[AutoSize]]
+* [[Multiline]] - Enable multiline text input
+* [[Searchable]] - Enable search in dropdown lists
+* [[Fuzzy]] - Enable fuzzy matching in searchable dropdowns
 * [[HelperCanvas]]
 * [[Redraw]]

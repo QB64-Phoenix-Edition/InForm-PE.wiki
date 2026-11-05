@@ -6,6 +6,8 @@ With the [[PasswordField]] property you can hide the text typed by the user usin
 
 With the [[Mask]] array you can define a numeric input mask for the text field.
 
+With the [[Multiline]] property, textboxes can accept multiple lines of text. Enter adds line breaks, and the textbox supports scrolling, cursor navigation, and text selection across lines.
+
 To read back what was typed, use the [[Text]] array:
 
 ```vb
@@ -34,6 +36,7 @@ The Caption property can be used to display a caption inside the textbox. The ca
 * [[Top/Left/Width/Height|Position and size]]
 * [[Font]]
 * [[PasswordField]]
+* [[Multiline]] - Enable multiline text input with scrolling
 * [[Tool tip]]
 * [[Color properties]]
 * [[Disabled]]

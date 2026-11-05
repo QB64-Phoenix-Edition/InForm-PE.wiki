@@ -14,6 +14,8 @@ theItem% = Control(ControlID).Value
 
 To read the text of the selected item, use the [[GetItem|List methods]] method.
 
+Dropdown lists can be made searchable with the [[Searchable]] property. When enabled, typing in the dropdown filters the list to show matching items. The [[Fuzzy]] property enables fuzzy matching where letters can have other characters in between (e.g., "rs10" finds "Resistor 10k").
+
 ### [[Events]]
 
 * [[ValueChanged]]
@@ -44,3 +46,5 @@ To read the text of the selected item, use the [[GetItem|List methods]] method.
 * [[BackStyle]]
 * [[Hidden]]
 * [[Value]]
+* [[Searchable]] - Enable search/filter in dropdown lists
+* [[Fuzzy]] - Enable fuzzy matching in searchable dropdowns

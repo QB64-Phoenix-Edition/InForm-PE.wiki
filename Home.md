@@ -40,6 +40,7 @@ The following controls are available. Click their names below to read more about
 * [[Menus]]
 * [[ContextMenu]]
 * [[TabControl]]
+* [[DataGrid]]
 
 ## Advanced Features
 
@@ -79,6 +80,9 @@ Controls are manipulated with properties. Key property documentation:
 * [[HelperCanvas]] - Image pointer for controls (alternative to LoadImage)
 * [[Redraw]] - Force specific control to redraw
 * [[AutoSize]] - Auto-resize labels to fit text
+* [[Multiline]] - Enable multiline text input
+* [[Searchable]] - Enable search in dropdown lists
+* [[Fuzzy]] - Enable fuzzy matching in searchable dropdowns
 
 ## Events
 
