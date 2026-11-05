@@ -1,4 +1,4 @@
-The `SetFrameRate` method adjusts the refresh rate of the `BeforeUpdateDisplay` event. The default is approximately 30 frames per second (fps). You can set it to a higher number (but not lower than 30).
+The `SetFrameRate` method adjusts the refresh rate of the [[BeforeUpdateDisplay]] event. The default is approximately 30 frames per second (fps). You can set it to a higher number (but not lower than 30).
 
 Syntax:
 

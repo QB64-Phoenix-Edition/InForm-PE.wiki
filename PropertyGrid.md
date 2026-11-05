@@ -8,11 +8,11 @@ The grid takes care of the parts that are tedious to write by hand:
 - When the rows don't fit, a scrollbar appears on the frame's right edge, the same as a list box's. Rows get narrower to make room for it, and controls you attached to the right of a row slide left. The grid then scrolls with the scrollbar's buttons, track and thumb, with the mouse wheel anywhere over the grid, or by tabbing to a row that's out of view.
 - In a text row, **Enter** (or leaving the box) commits what was typed and **Esc** puts back the row's value.
 - While a box has focus, its border turns **green** when the text is the row's value, and **red** when a value was entered but the row ended up with another one (for example, your code kept it in range).
-- Every change arrives in one place: `__UI_ValueChanged`, with the frame's ID.
+- Every change arrives in one place: [[ValueChanged]], with the frame's ID.
 
 ## Quick start
 
-Put a frame on your form in the designer, then add rows to it in `__UI_OnLoad`:
+Put a frame on your form in the designer, then add rows to it in [[OnLoad]]:
 
 ```vb
 SUB __UI_OnLoad
@@ -52,7 +52,7 @@ To turn a frame of your own into a property grid:
 
 1. Add a frame to your form.
 2. Right-click the frame and pick **Add property** and then a kind of row (text box, integer box, number box, choice, toggle or button). Each row is added with a key that isn't used yet (`text1`, `choice2`...), and the frame keeps its size: rows that don't fit get a scrollbar, which you can scroll with the mouse wheel. You can also type the rows straight into the frame's **Rows** property, one per line. Separate lines with `\n`, or paste several lines with the paste button next to the box.
-3. The designer draws the rows the way they will look. When the program starts, they become real rows, before `__UI_OnLoad` runs.
+3. The designer draws the rows the way they will look. When the program starts, they become real rows, before [[OnLoad]] runs.
 
 Each line is `key|kind|label|items`:
 
@@ -69,15 +69,15 @@ Notes
 - **items** are a choice's items, separated by commas, or a button's caption.
 - A line with only a label (`Notes` above) makes a text row whose key is that label.
 
-Then use the rows from code exactly as below, for example `PropertyGrid_SetValue ShapeFrame, "size", "120"` in `__UI_OnLoad`.
+Then use the rows from code exactly as below, for example `PropertyGrid_SetValue ShapeFrame, "size", "120"` in [[OnLoad]].
 
 When you save the form, the exported `.bas` explains the grid where you'll need it:
 
-- `__UI_OnLoad` gets a comment about setting starting values.
-- `__UI_ValueChanged` gets a `CASE` for the frame with a `SELECT CASE PropertyGrid_ChangedRow$(...)` that has one `CASE` per row and a comment on reading its value.
-- `__UI_Click` gets a `SELECT CASE PropertyGrid_RowOf$(id)` for the grid's buttons.
+- [[OnLoad]] gets a comment about setting starting values.
+- [[ValueChanged]] gets a `CASE` for the frame with a `SELECT CASE PropertyGrid_ChangedRow$(...)` that has one `CASE` per row and a comment on reading its value.
+- [[Click|Mouse events]] gets a `SELECT CASE PropertyGrid_RowOf$(id)` for the grid's buttons.
 
-A frame that becomes a grid after the `.bas` was first exported gets its `__UI_ValueChanged` block added to your code the next time you save. Your existing code is left as it is.
+A frame that becomes a grid after the `.bas` was first exported gets its [[ValueChanged]] block added to your code the next time you save. Your existing code is left as it is.
 
 ## Rows
 
@@ -88,11 +88,11 @@ A frame that becomes a grid after the `.bas` was first exported gets its `__UI_V
 | `PropertyGrid_AddFloat` | text box for numbers | the number |
 | `PropertyGrid_AddChoice` | dropdown list (items separated by `\|`) | the chosen item's number, from 1 |
 | `PropertyGrid_AddToggle` | check box, with no label column | `"-1"` when checked, `"0"` when not |
-| `PropertyGrid_AddButton` | button | none: clicks go to `__UI_Click` |
+| `PropertyGrid_AddButton` | button | none: clicks go to [[Click|Mouse events]] |
 
 Values are always strings. Use `VAL()` to read numbers.
 
-The grid fires `__UI_ValueChanged` with the frame's ID when a text row is committed with a new value, or when a choice or toggle row changes. The control itself also fires its own event, which you can ignore.
+The grid fires [[ValueChanged]] with the frame's ID when a text row is committed with a new value, or when a choice or toggle row changes. The control itself also fires its own event, which you can ignore.
 
 To tell which row a button (or any row control) belongs to, use `PropertyGrid_RowOf$`:
 
@@ -146,7 +146,7 @@ Set or read a row's value. A box that has focus keeps what's being typed. `Prope
 FUNCTION PropertyGrid_ChangedRow$ (frameID AS LONG)
 ```
 
-The key of the row that just fired `__UI_ValueChanged`.
+The key of the row that just fired [[ValueChanged]].
 
 ```vb
 SUB PropertyGrid_ShowRow (frameID AS LONG, rowKey AS STRING, isShown AS _BYTE)
@@ -184,7 +184,7 @@ ToolTip(PropertyGrid_Control(ShapeFrame, "size")) = "From 10 to 200"
 FUNCTION PropertyGrid_RowState%% (frameID AS LONG, rowKey AS STRING)
 ```
 
-What a focused text row's border shows: `__UI_PropertyGrid_Normal`, `__UI_PropertyGrid_Confirmed` (green) or `__UI_PropertyGrid_Rejected` (red).
+What a focused text row's border shows: `__UI_PropertyGrid_Normal`, `__UI_PropertyGrid_Confirmed` (green) or `__UI_PropertyGrid_Rejected` (red). These are internal constants.
 
 ```vb
 SUB PropertyGrid_ScrollTo (frameID AS LONG, rowKey AS STRING)

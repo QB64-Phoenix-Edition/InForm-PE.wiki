@@ -10,11 +10,11 @@ The grid takes care of the parts that are tedious to write by hand:
 - Whole rows can be selected as a range: **Shift** with Up/Down/Page Up/Page Down (or **Ctrl+Shift+Home/End**), **Shift+click**, or dragging over rows (past the top or bottom of the table, the grid scrolls). Cells aren't selected one by one: a range is for removing or moving rows.
 - When the rows don't fit, a scrollbar appears on the right, the same as a list box's, and the mouse wheel scrolls the grid. The row below the last whole one shows cut off, and scrolls into full view when it's clicked or edited.
 - When the columns don't fit, a scrollbar appears at the bottom and the grid scrolls sideways a whole column at a time. Moving to a column out of view (arrow keys, **Tab**, a click on one cut off at the right) scrolls to it. **Shift**+wheel scrolls sideways, and so does the wheel alone when every row fits.
-- Every change arrives in one place: `__UI_ValueChanged`, with the frame's ID.
+- Every change arrives in one place: [[ValueChanged]], with the frame's ID.
 
 ## Quick start
 
-Click **Data grid** in the designer's toolbox and set up its columns and rows there (see [In the designer](#in-the-designer)), or put a frame on your form and add columns and rows to it in `__UI_OnLoad`:
+Click **Data grid** in the designer's toolbox and set up its columns and rows there (see [In the designer](#in-the-designer)), or put a frame on your form and add columns and rows to it in [[OnLoad]]:
 
 ```vb
 SUB __UI_OnLoad
@@ -87,18 +87,18 @@ Milk|Dairy|2
 - Each line after `#rows` is a row, with its cells separated by `|`. Cells left out get their column's default. A blank line between rows is a row of defaults; blank lines at the end are left out.
 - Cells written here can't contain `|` or line breaks. Your code can put them in a cell with `DataGrid_SetCell`.
 
-When the program starts, the grid is built before `__UI_OnLoad` runs, so your code can add rows or change cells there. When you save the form, the exported `.bas` explains the grid in `__UI_OnLoad`, and `__UI_ValueChanged` gets a `CASE` for the frame with one `CASE` per column.
+When the program starts, the grid is built before [[OnLoad]] runs, so your code can add rows or change cells there. When you save the form, the exported `.bas` explains the grid in [[OnLoad]], and [[ValueChanged]] gets a `CASE` for the frame with one `CASE` per column.
 
 ## Events
 
-The grid fires `__UI_ValueChanged` with the frame's ID when:
+The grid fires [[ValueChanged]] with the frame's ID when:
 
 - the user changes a cell: `DataGrid_ChangedRow` and `DataGrid_ChangedColumn` say which one.
 - the user makes another cell current: `DataGrid_ChangedRow` is its row and `DataGrid_ChangedColumn` is `0`.
 
 Changes made by your code (`DataGrid_SetCell`, `DataGrid_Select`...) don't fire it.
 
-Arrow keys and the other keys the grid doesn't use still reach `__UI_KeyPress` with the frame's ID, so you can add your own (for example, **Insert** to add a row).
+Arrow keys and the other keys the grid doesn't use still reach [[KeyPress]] with the frame's ID, so you can add your own (for example, **Insert** to add a row).
 
 While a cell is edited, the grid puts a text box or a dropdown list of its own on top of the cell. They're in the frame, and they fire their own events, which you can ignore. `DataGrid_GridOf` tells them apart:
 
@@ -139,7 +139,7 @@ The options are added together:
 - Fields in quotes can hold the separator, line breaks, `|` and quotes (written twice: `""`). A UTF-8 byte order mark at the start is left out, and so are blank lines.
 - Numbers are read with `VAL` (integers are rounded). A toggle is checked by `-1`, `1`, `true`, `yes`, `y`, `x` or `on`, in any case, and saved as `-1` or `0`.
 - Saving keeps what's being typed in a cell first, writes lines ending in CR+LF, and replaces the file.
-- Loading doesn't fire `__UI_ValueChanged`.
+- Loading doesn't fire [[ValueChanged]].
 
 The `DataGridCSVDemo` example keeps an inventory in a CSV file, with product IDs as row tags, and copies and pastes rows to and from spreadsheets.
 
@@ -150,7 +150,7 @@ n = DataGrid_FromCSV(ListFrame, _CLIPBOARD$, __UI_DataGrid_CSVTab) ' cells copie
 _CLIPBOARD$ = DataGrid_ToCSV(ListFrame, __UI_DataGrid_CSVTab + __UI_DataGrid_CSVHeader)
 ```
 
-To keep a source up to date as the user edits, rather than saving it all at once, load the rows with their IDs as tags and write each change back in `__UI_ValueChanged`:
+To keep a source up to date as the user edits, rather than saving it all at once, load the rows with their IDs as tags and write each change back in [[ValueChanged]]:
 
 ```vb
 SUB __UI_ValueChanged (id AS LONG)
@@ -237,7 +237,7 @@ FUNCTION DataGrid_ChangedRow& (frameID AS LONG)
 FUNCTION DataGrid_ChangedColumn& (frameID AS LONG)
 ```
 
-What fired `__UI_ValueChanged` (see [Events](#events)).
+What fired [[ValueChanged]] (see [Events](#events)).
 
 ```vb
 FUNCTION DataGrid_SelectionFirst& (frameID AS LONG)
@@ -250,7 +250,7 @@ SUB DataGrid_RemoveSelection (frameID AS LONG)
 
 The selected rows: the current row alone, or a range selected with Shift or by dragging. `DataGrid_SelectRows` selects a range from code (the current cell goes to `toRow`). `DataGrid_MoveSelection` moves the selected rows up (`-1`) or down (`1`) one place and keeps them selected, and `DataGrid_RemoveSelection` removes them. Moving the current cell without Shift leaves only its row selected.
 
-With several rows selected, **Delete** doesn't clear a cell: it goes on to `__UI_KeyPress`, so your program can remove the rows:
+With several rows selected, **Delete** doesn't clear a cell: it goes on to [[KeyPress]], so your program can remove the rows:
 
 ```vb
 SUB __UI_KeyPress (id AS LONG)

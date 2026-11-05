@@ -6,4 +6,4 @@ Example:
 Control(myControl).Redraw = True
 ```
 
-For forcing all controls to redraw, use the global variable `__UI_ForceRedraw` instead.
+For forcing all controls to redraw, use the global variable [[__UI_ForceRedraw]] instead.

@@ -16,7 +16,7 @@ Like frames, tab controls can't be placed inside another container.
 - The tab captions are stored in `Text(id)`, one per line, the same way list box items are.
 - `Control(id).Value` is the active tab (starting at 1) and `Control(id).Max` is the number of tabs.
 - Every child control has a `TabPage` property: the tab it belongs to. `0` means the control is shown on every tab.
-- Switching tabs fires `__UI_ValueChanged` for the tab control.
+- Switching tabs fires [[ValueChanged]] for the tab control.
 
 Users can switch tabs with the mouse, with the Left/Right/Home/End keys when the tab strip has focus, and with Ctrl+Tab / Ctrl+Shift+Tab from any control inside the tab control.
 
@@ -59,7 +59,7 @@ Change or read tab captions, and count the tabs.
 SUB SetActiveTab (id AS LONG, index AS LONG)
 ```
 
-Shows a tab, the same as clicking it (fires `__UI_ValueChanged`).
+Shows a tab, the same as clicking it (fires [[ValueChanged]]).
 
 ```vb
 SUB SetControlTab (controlId AS LONG, page AS LONG)
